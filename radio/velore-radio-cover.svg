@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#050505"/>
+  <rect x="36" y="36" width="728" height="728" fill="none" stroke="#D4B476" stroke-width="3"/>
+  <rect x="52" y="52" width="696" height="696" fill="none" stroke="#D4B476" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="400" cy="330" r="118" fill="none" stroke="#D4B476" stroke-width="3"/>
+  <circle cx="400" cy="330" r="86" fill="none" stroke="#D4B476" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="400" y="372" text-anchor="middle" font-family="Georgia, serif" font-size="118" fill="#D4B476">V</text>
+  <text x="400" y="540" text-anchor="middle" font-family="Georgia, serif" font-size="64" letter-spacing="10" fill="#F5E7C6">VELORÉ</text>
+  <text x="400" y="602" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" letter-spacing="16" fill="#D4B476">RADIO</text>
+  <line x1="250" y1="648" x2="550" y2="648" stroke="#D4B476" stroke-width="2"/>
+</svg>
